@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Katalog Buku - Perpustakaan Digital</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .katalog {
+            padding: 30px;
+            text-align: center;
+        }
+
+        .daftar-buku {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .buku {
+            background: rgb(178, 210, 205);
+            padding: 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px #0889a215;
+        }
+
+        .buku img {
+            width: 150px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .buku h3 {
+            color: #aeb367;
+        }
+
+        .tombol {
+            display: inline-block;
+            background: #b5c4a5;
+            color: rgb(23, 145, 167);
+            padding: 10px 18px;
+            text-decoration: none;
+            border-radius: 6px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Perpustakaan Digital</h1>
+    <p>Temukan buku favoritmu di sini</p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="katalog.html">Katalog Buku</a>
+    <a href="pendaftaran.html">Pendaftaran</a>
+    <a href="profile.html">Profil</a>
+</nav>
+
+<section class="katalog">
+    <h2>Katalog Buku</h2>
+    <p>Pilih buku yang ingin kamu baca dan pelajari.</p>
+
+    <div class="daftar-buku">
+
+        <div class="buku">
+            <img src="bukuilmu.jpeg" alt="Buku Pengetahuan">
+            <h3>Ilmu Pengetahuan</h3>
+            <p>Buku untuk menambah wawasan dan pengetahuan.</p>
+            <a href="pendaftaran.html" class="tombol">Pinjam Buku</a>
+        </div>
+
+        <div class="buku">
+            <img src="bukuteknologidigital.jpeg" alt="Buku Teknologi">
+            <h3>Teknologi Digital</h3>
+            <p>Mengenal perkembangan teknologi dan dunia digital.</p>
+            <a href="pendaftaran.html" class="tombol">Pinjam Buku</a>
+        </div>
+
+        <div class="buku">
+            <img src="bukupendidikan.jpeg" alt="Buku Pendidikan">
+            <h3>Pendidikan</h3>
+            <p>Materi pembelajaran untuk pelajar dan mahasiswa.</p>
+            <a href="pendaftaran.html" class="tombol">Pinjam Buku</a>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 Perpustakaan Digital</p>
+</footer>
+
+</body>
+</html>
+```
